@@ -1,0 +1,4 @@
+card_id,customer_id,card_type,credit_limit,outstanding_amount
+301,101,Visa,100000,25000
+302,102,MasterCard,150000,40000
+303,104,Visa,120000,15000

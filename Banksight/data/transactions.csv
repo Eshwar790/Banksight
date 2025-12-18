@@ -1,0 +1,5 @@
+transaction_id,account_id,transaction_date,transaction_type,amount
+401,10001,2024-01-10,Debit,5000
+402,10002,2024-01-12,Credit,20000
+403,10003,2024-01-15,Debit,10000
+404,10004,2024-01-18,Credit,15000

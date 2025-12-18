@@ -1,0 +1,4 @@
+loan_id,customer_id,loan_type,loan_amount,interest_rate
+201,101,Home Loan,500000,7.5
+202,102,Car Loan,300000,9.0
+203,103,Personal Loan,200000,11.5

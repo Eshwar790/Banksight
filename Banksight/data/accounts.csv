@@ -1,0 +1,5 @@
+account_id,customer_id,account_type,balance,branch_id
+10001,101,Savings,45000,1
+10002,102,Current,120000,2
+10003,103,Savings,80000,3
+10004,104,Savings,60000,1
